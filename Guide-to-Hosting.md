@@ -24,4 +24,7 @@ The filenames/pathnames in the appcache.mf file cannot contain spaces... you mus
 
 Also, if you use appcache and you add or remove many files you should update the progressAC() function in the TridentSandbox.htm main page so that the Downloading... (50%) calculation is based off the correct hardcoded number of files.  The only automated way of determining this is via an ajax call to get the manifest and parsing it and I did not wish to do that. 
 
-If you have any questions you can direct them to admin@obeliskos.com
+### Troubleshooting : 
+Troubleshooting AppCache issues is usually done via the client browser.  So if you are using Internet Explorer 10/11 you might hit the F12 key to open the developer tools and make sure the console tab is visible within that.  Then try to visit your appcache page and if (during the process of an appcache install) an error is encountered with a file, it will tell you the file it had trouble with here in the console.
+
+If you have any questions you can also direct them to admin@obeliskos.com
