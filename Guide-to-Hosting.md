@@ -16,8 +16,6 @@ Other Mime types may be needed for the font-awesome fonts to work properly, so t
 * **.otf**  font/opentype
 * **.woff** application/font-woff
 
-The above works correctly for my web host and consumed by Internet Explorer 10/11, Firefox, etc.  
-
 Fonts are a pain to work with in AppCache and to test them I download the appcache site, go immediately offline, and verify the fonts work.  To get the font-awesome fonts working I had to append fake query params to force their retrieval (lazy loaded?), however tinyMCE requires no fake query params (just the normal file name).  I don't exactly know why this is, but I believe for the fonts I have it works reliably with this appcache.mf configuration.
 
 The filenames/pathnames in the appcache.mf file cannot contain spaces... you must convert all spaces to %20 which is a hex encoded space.
