@@ -2,17 +2,19 @@
 
 I host Trident Sandbox at my http://www.obeliskos.com/TridentSandbox site so that you don't have to.  If for some reason you would rather host your own Trident Sandbox web server, this guide should help provide a quick overview of the more specific changes needed.
 
-**To AppCache or not to AppCache **:
+### To AppCache or not to AppCache :
+
 It might be helpful to describe the AppCache configuration first.  If you are hosting this yourself, its quite possible that it is because you want to make changes to the source code/libraries yourself.  During active development, you may want to disable AppCache, or if your server is always available you may choose not to use AppCache at all.  In that case, to disable AppCache, edit the TridentSandbox.htm file and at the top of that file in the HTML tag, remove the manifest="appcache.mf" attribute from that tag.
 
 If you decide to use AppCache, and you add additional files (such as adding new script or css references) you will need to modify the appcache.mf file to include those files into your offline app cache.  I set the file extension to mf because on IIS .manifest is already used for click-once deployment apps.  Because of this custom extension, you will need to add the mime type for .mf files to be 'text/cache-manifest' on your web server mime types.
 
+### Mime Types :
 Other Mime types may be needed for the font-awesome fonts to work properly, so to summarize all the Mime Types you might need to change here is a comprehensive list : 
-.mf   text/cache-manifest
-.prg  application/json   (This is needed for the samples browser to work correctly)
-.eot  application/vnd.ms-fontobject
-.otf  font/opentype
-.woff application/font-woff
+* **.mf**   text/cache-manifest
+* **.prg**  application/json   (This is needed for the samples browser to work correctly)
+* **.eot**  application/vnd.ms-fontobject
+* **.otf**  font/opentype
+* **.woff** application/font-woff
 
 The above works correctly for my web host and consumed by Internet Explorer 10/11, Firefox, etc.  
 
