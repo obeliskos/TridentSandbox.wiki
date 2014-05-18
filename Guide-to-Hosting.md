@@ -2,7 +2,7 @@
 
 I host Trident Sandbox at my http://www.obeliskos.com/TridentSandbox site so that you don't have to.  If for some reason you would rather host your own Trident Sandbox web server, this guide should help provide a quick overview of the more specific changes needed.  There is no real 'server logic' other than the serving up of files for the client to process, so mime types are important, as is configuration of files which are served up.
 
-### To AppCache or not to AppCache :
+### Hosting AppCache -vs- just plain Hosting :
 
 It might be helpful to describe the AppCache configuration first.  If you are hosting this yourself, its quite possible that it is because you want to make changes to the source code/libraries yourself.  During active development, you may want to disable AppCache, or if your server is always available you may choose not to use AppCache at all.  In that case, to disable AppCache, edit the TridentSandbox.htm file and at the top of that file in the HTML tag, remove the manifest="appcache.mf" attribute from that tag.
 
