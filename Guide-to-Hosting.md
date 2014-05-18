@@ -1,6 +1,6 @@
 ### Guide to Hosting Trident Sandbox
 
-I host Trident Sandbox at my http://www.obeliskos.com/TridentSandbox site so that you don't have to.  If for some reason you would rather host your own Trident Sandbox web server, this guide should help provide a quick overview of the more specific changes needed.
+I host Trident Sandbox at my http://www.obeliskos.com/TridentSandbox site so that you don't have to.  If for some reason you would rather host your own Trident Sandbox web server, this guide should help provide a quick overview of the more specific changes needed.  There is no real 'server logic' other than the serving up of files for the client to process, so mime types are important, as is configuration of files which are served up.
 
 ### To AppCache or not to AppCache :
 
