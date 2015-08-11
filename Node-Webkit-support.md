@@ -6,7 +6,7 @@ By default (with node webkit in your operating system path), you should be able 
 nw .
 ```
 
-Other alternatives might be to download releases as a zip file and rename the zip file to have a .nw extension.  You might then run the packaged environment using : 
+Other alternatives might be to zip the contents of the directory into a zip file and rename it to have a .nw extension.  You might then run the packaged environment using : 
 
 ```
 nw TridentSandbox.nw
